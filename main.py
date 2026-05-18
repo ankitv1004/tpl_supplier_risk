@@ -1,7 +1,6 @@
-#modified code
-import os
 import json
 import asyncio
+from contextlib import asynccontextmanager
 
 import pandas as pd
 import requests
@@ -11,16 +10,6 @@ from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
 from sentence_transformers import SentenceTransformer
 from duckduckgo_search import DDGS
-
-app = FastAPI(title="Supply Chain Agentic AI Orchestrator (Groq Hybrid Edition)")
-
-app.add_middleware(
-    CORSMiddleware,
-    allow_origins=["*"],
-    allow_credentials=True,
-    allow_methods=["*"],
-    allow_headers=["*"],
-)
 
 # ---------------------------------------------------------
 # 1. Config & AI Models Setup
@@ -50,9 +39,8 @@ materials_df: pd.DataFrame = None
 
 
 # ---------------------------------------------------------
-# 2. Startup: Load Historical Data + Supplier Registry
+# 2. Modern Lifespan Setup (Replaces Deprecated App Events)
 # ---------------------------------------------------------
-@app.on_event("startup")
 def load_historical_data():
     """Reads the CSV on boot and creates Vector Embeddings for the agents' memory."""
     if history_collection.count() == 0:
@@ -84,7 +72,6 @@ def load_historical_data():
             print(f"⚠️ Error loading historical CSV: {e}")
 
 
-@app.on_event("startup")
 def load_supplier_registry():
     """Loads alternate supplier and material data from CSVs into memory."""
     global suppliers_df, materials_df
@@ -96,6 +83,29 @@ def load_supplier_registry():
         print(f"✅ Loaded {len(suppliers_df)} supplier rows | {n_sup} suppliers | {n_sku} SKUs.")
     except Exception as e:
         print(f"⚠️ Error loading supplier registry: {e}")
+
+
+@asynccontextmanager
+async def lifespan(app: FastAPI):
+    # Run startup initialization sequences
+    load_historical_data()
+    load_supplier_registry()
+    yield
+    # Clean up operations on shutdown can go here if needed
+
+
+app = FastAPI(
+    title="Supply Chain Agentic AI Orchestrator (Groq Hybrid Edition)",
+    lifespan=lifespan
+)
+
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=["*"],
+    allow_credentials=True,
+    allow_methods=["*"],
+    allow_headers=["*"],
+)
 
 
 # ---------------------------------------------------------
@@ -183,7 +193,6 @@ async def call_agent(system_prompt: str, user_prompt: str, model_name: str, expe
 # ---------------------------------------------------------
 # 4. The Intelligent Agents
 # ---------------------------------------------------------
-
 async def web_crawler_agent(event: SupplyChainEvent):
     """AGENT 1: Risk intelligence (llama-3.3-70b-versatile)"""
     search_query = f"{event.source} weather local events supply chain disruptions news"
