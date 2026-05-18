@@ -29,7 +29,7 @@ RUN pip install --no-cache-dir --upgrade pip && \
 # This stops the container from stalling on its first startup while fetching the ~120MB model
 RUN python -c "from sentence_transformers import SentenceTransformer; SentenceTransformer('all-MiniLM-L6-v2')"
 
-# Copy your application code and required CSV data files into the container
+# Copy your application code (main.py) and required CSV data files into the container
 COPY main.py .
 COPY supply_chain_history.csv .
 COPY suppliers.csv .
@@ -38,5 +38,5 @@ COPY materials.csv .
 # Expose the default FastAPI port
 EXPOSE 8000
 
-# Start the FastAPI application using Uvicorn
+# Start the FastAPI application using Uvicorn (targeting main.py and the app instance)
 CMD ["uvicorn", "main:app", "--host", "0.0.0.0", "--port", "8000"]
