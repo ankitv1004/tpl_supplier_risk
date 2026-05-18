@@ -1,0 +1,41 @@
+sku_id,material_description,category,unit
+AUTO_55913,Automotive brake disc 280mm vented cast iron OE-grade,Automotive,piece
+TEX_55526,Polyester fabric roll woven 280 GSM industrial grade,Textile,meter
+CHIP_81274,Microprocessor ARM Cortex-A53 quad-core 1.4GHz BGA package,Electronics,piece
+PHARMA_82921,Pharmaceutical glass vials 10ml Type I borosilicate sterilized,Pharmaceutical,piece
+PHARMA_91094,Active pharmaceutical ingredient paracetamol USP 99.8% bulk,Pharmaceutical,kilogram
+TEX_24468,Cotton denim fabric 14oz indigo-dyed 150cm selvedge,Textile,meter
+TEX_56689,Linen blend fabric 200 GSM bleached 145cm width,Textile,meter
+PHARMA_34702,Pharmaceutical excipient lactose monohydrate 200-mesh,Pharmaceutical,kilogram
+CHIP_36035,Power management IC 5V/3A buck converter QFN-20 industrial,Electronics,piece
+ELEC_4063,Aluminum electrolytic capacitor 100uF 25V radial low-ESR 105C,Electronics,piece
+SKU_30264,Stainless steel hex bolts M8x40 grade 8.8 zinc-plated industrial,Industrial,piece
+TEX_90114,Silk fabric mulberry charmeuse 22 momme premium grade,Textile,meter
+FOOD_48633,Refined palm oil food-grade 25L jerrycan ISO 22000 certified,Food,liter
+AUTO_13345,Engine piston ring set 86mm forged steel turbo-spec,Automotive,set
+AUTO_99197,Timing belt 25mm width rubber reinforced 120-tooth OEM,Automotive,piece
+FOOD_84823,Sodium benzoate food preservative E211 FCC-grade,Food,kilogram
+SEMI_24227,Silicon wafer 200mm P-type prime grade epitaxial,Semiconductor,piece
+TEX_26818,Wool worsted fabric 280 GSM navy blue suiting grade,Textile,meter
+SEMI_48469,MOSFET N-channel 100V 50A TO-220 logic-level industrial,Semiconductor,piece
+AUTO_57924,Shock absorber front strut gas-charged twin-tube assembly,Automotive,piece
+SKU_36028,PVC pipe 110mm Schedule 80 pressure-grade plumbing industrial,Industrial,meter
+SKU_38058,Bearing seal kit 65mm radial shaft NBR rubber industrial,Industrial,kit
+FOOD_44627,Bovine gelatin 250 bloom kosher halal food-grade powder,Food,kilogram
+ELEC_95427,Printed circuit board 4-layer FR4 1.6mm HASL finish 100x80mm,Electronics,piece
+AUTO_39403,Alternator 12V 120A heavy-duty replacement OEM-spec,Automotive,piece
+TEX_46344,Polyester knit jersey 180 GSM 145cm width technical apparel,Textile,meter
+SKU_44583,Conveyor belt 800mm PVC food-grade smooth surface industrial,Industrial,meter
+PHARMA_16331,Pharma blister pack PVC-PVDC 250 micron clear medical-grade,Pharmaceutical,piece
+SEMI_74124,Schottky diode 60V 5A SMA package automotive-grade,Semiconductor,piece
+TEX_11927,Cotton twill fabric 240 GSM 150cm khaki industrial uniform,Textile,meter
+AUTO_88677,Radiator aluminum core 600mm dual-pass cooling assembly,Automotive,piece
+AUTO_68324,Wheel bearing hub assembly 5-stud sealed unit OEM,Automotive,piece
+CHIP_50429,FPGA Xilinx Spartan-7 50K logic cells -1L speed grade,Electronics,piece
+PHARMA_19155,Empty hard gelatin capsules size 0 white kosher pharma,Pharmaceutical,piece
+TEX_72735,Nylon ripstop fabric 70D 200cm width black tactical-grade,Textile,meter
+SKU_67841,Helical gear box 50:1 ratio 5HP cast iron housing industrial,Industrial,piece
+SEMI_11801,IGBT module 1200V 600A half-bridge industrial inverter,Semiconductor,piece
+TEX_10144,Viscose rayon fabric 150 GSM 145cm digital-print ready,Textile,meter
+SKU_88714,Centrifugal pump 5HP stainless steel 50m head industrial,Industrial,piece
+CHIP_21478,Microcontroller STM32F4 ARM Cortex-M4 168MHz LQFP-100,Electronics,piece

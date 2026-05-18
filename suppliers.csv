@@ -1,0 +1,121 @@
+supplier_name,sku_id,location,lead_time_days,per_unit_rate,reliability_score,capacity_units_per_month
+Prime Electronics,AUTO_55913,"Sao Paulo, Brazil",8,44.52,0.85,40000
+Nexus Supply Group,AUTO_55913,"Rotterdam, Netherlands",7,40.02,0.89,15000
+Global Supply Co,AUTO_55913,"Ho Chi Minh City, Vietnam",12,38.31,0.88,15000
+Prime Electronics,TEX_55526,"Los Angeles, USA",10,708.31,0.92,75000
+Global Supply Co,TEX_55526,"Singapore, Singapore",13,656.71,0.93,15000
+Quantum Parts,TEX_55526,"Jakarta, Indonesia",18,790.18,0.84,25000
+TechMakers Ltd,CHIP_81274,"Detroit, USA",10,617.88,0.95,40000
+Nova Logistics,CHIP_81274,"Sydney, Australia",16,607.36,0.89,90000
+Global Supply Co,CHIP_81274,"Shanghai, China",8,534.59,0.96,45000
+Nova Logistics,PHARMA_82921,"Chennai, India",8,804.48,0.91,75000
+Horizon Materials,PHARMA_82921,"Dubai, UAE",12,882.19,0.93,15000
+Nexus Supply Group,PHARMA_82921,"Rotterdam, Netherlands",17,924.64,0.83,70000
+Apex Manufacturing,PHARMA_91094,"Frankfurt, Germany",12,840.37,0.87,40000
+Nexus Supply Group,PHARMA_91094,"Rotterdam, Netherlands",10,920.74,0.88,25000
+Pioneer Components,PHARMA_91094,"Dubai, UAE",13,762.38,0.97,70000
+TechMakers Ltd,TEX_24468,"San Jose, USA",10,779.47,0.92,20000
+Nexus Supply Group,TEX_24468,"Taipei, Taiwan",13,882.18,0.79,55000
+Prime Electronics,TEX_24468,"Singapore, Singapore",11,901.64,0.9,45000
+Nexus Supply Group,TEX_56689,"Rotterdam, Netherlands",14,508.7,0.86,30000
+Apex Manufacturing,TEX_56689,"Jakarta, Indonesia",17,565.4,0.85,25000
+Pioneer Components,TEX_56689,"San Jose, USA",6,523.11,0.94,25000
+Prime Electronics,PHARMA_34702,"Singapore, Singapore",9,51.15,0.93,50000
+Nova Logistics,PHARMA_34702,"Rotterdam, Netherlands",21,50.31,0.83,55000
+Quantum Parts,PHARMA_34702,"Jakarta, Indonesia",8,58.89,0.91,55000
+Pioneer Components,CHIP_36035,"San Jose, USA",11,377.77,0.93,40000
+TechMakers Ltd,CHIP_36035,"Seoul, South Korea",5,378.59,0.96,70000
+Nexus Supply Group,CHIP_36035,"San Jose, USA",21,355.93,0.95,90000
+Pioneer Components,ELEC_4063,"Bangkok, Thailand",11,254.88,0.93,60000
+Apex Manufacturing,ELEC_4063,"Mexico City, Mexico",21,250.0,0.95,55000
+Nova Logistics,ELEC_4063,"Chennai, India",8,245.57,0.96,90000
+Horizon Materials,SKU_30264,"Dubai, UAE",11,210.95,0.87,30000
+TechMakers Ltd,SKU_30264,"Detroit, USA",9,233.35,0.8,45000
+Global Supply Co,SKU_30264,"Ho Chi Minh City, Vietnam",13,249.22,0.88,55000
+Prime Electronics,TEX_90114,"Tokyo, Japan",13,157.6,0.95,60000
+Nexus Supply Group,TEX_90114,"Dubai, UAE",19,155.97,0.95,45000
+Pioneer Components,TEX_90114,"Bangkok, Thailand",7,140.63,0.84,55000
+Nexus Supply Group,FOOD_48633,"San Jose, USA",10,47.1,0.91,20000
+TechMakers Ltd,FOOD_48633,"Detroit, USA",15,43.81,0.79,25000
+Prime Electronics,FOOD_48633,"Los Angeles, USA",11,44.63,0.88,70000
+Pioneer Components,AUTO_13345,"Sao Paulo, Brazil",14,228.92,0.87,50000
+Quantum Parts,AUTO_13345,"Bangkok, Thailand",18,202.14,0.85,45000
+Apex Manufacturing,AUTO_13345,"Frankfurt, Germany",8,232.0,0.79,70000
+Apex Manufacturing,AUTO_99197,"Mexico City, Mexico",12,614.79,0.93,20000
+Nexus Supply Group,AUTO_99197,"Taipei, Taiwan",9,563.5,0.86,35000
+Global Supply Co,AUTO_99197,"Ho Chi Minh City, Vietnam",19,622.12,0.93,90000
+Quantum Parts,FOOD_84823,"Jakarta, Indonesia",8,533.02,0.86,60000
+Prime Electronics,FOOD_84823,"Tokyo, Japan",10,625.89,0.86,45000
+TechMakers Ltd,FOOD_84823,"Seoul, South Korea",6,492.94,0.81,15000
+Prime Electronics,SEMI_24227,"Singapore, Singapore",13,382.12,0.88,50000
+Pioneer Components,SEMI_24227,"Dubai, UAE",9,417.97,0.82,25000
+Quantum Parts,SEMI_24227,"Bangkok, Thailand",6,454.36,0.92,15000
+Quantum Parts,TEX_26818,"Dubai, UAE",7,530.21,0.91,60000
+Global Supply Co,TEX_26818,"Singapore, Singapore",7,461.23,0.94,15000
+Nova Logistics,TEX_26818,"Chicago, USA",17,561.1,0.8,55000
+Nova Logistics,SEMI_48469,"Chicago, USA",10,598.93,0.91,20000
+TechMakers Ltd,SEMI_48469,"Jakarta, Indonesia",13,646.89,0.82,70000
+Quantum Parts,SEMI_48469,"Dubai, UAE",17,574.95,0.8,70000
+Nova Logistics,AUTO_57924,"Sydney, Australia",11,502.54,0.9,20000
+Prime Electronics,AUTO_57924,"Sao Paulo, Brazil",7,536.41,0.88,55000
+Vertex Industries,AUTO_57924,"Los Angeles, USA",7,473.8,0.95,35000
+Horizon Materials,SKU_36028,"Mexico City, Mexico",11,234.28,0.87,60000
+Nexus Supply Group,SKU_36028,"Dubai, UAE",8,253.9,0.96,25000
+Prime Electronics,SKU_36028,"Sao Paulo, Brazil",9,220.82,0.83,55000
+Nexus Supply Group,SKU_38058,"London, UK",10,445.25,0.92,30000
+Pioneer Components,SKU_38058,"San Jose, USA",7,417.6,0.9,90000
+Vertex Industries,SKU_38058,"Rotterdam, Netherlands",15,421.58,0.93,70000
+Vertex Industries,FOOD_44627,"Rotterdam, Netherlands",11,761.18,0.87,50000
+Global Supply Co,FOOD_44627,"Ho Chi Minh City, Vietnam",7,796.44,0.96,70000
+Horizon Materials,FOOD_44627,"Dubai, UAE",16,887.82,0.89,25000
+Nova Logistics,ELEC_95427,"Chicago, USA",13,123.19,0.86,40000
+Horizon Materials,ELEC_95427,"Mexico City, Mexico",12,143.47,0.91,35000
+Prime Electronics,ELEC_95427,"Los Angeles, USA",9,138.35,0.96,25000
+Vertex Industries,AUTO_39403,"Seoul, South Korea",9,532.02,0.95,30000
+Horizon Materials,AUTO_39403,"Jakarta, Indonesia",18,485.62,0.93,90000
+Prime Electronics,AUTO_39403,"Tokyo, Japan",13,589.09,0.81,70000
+Apex Manufacturing,TEX_46344,"Los Angeles, USA",8,114.57,0.89,20000
+Vertex Industries,TEX_46344,"Chennai, India",16,105.39,0.84,90000
+Nexus Supply Group,TEX_46344,"San Jose, USA",5,132.32,0.91,45000
+Pioneer Components,SKU_44583,"Dubai, UAE",12,325.7,0.88,20000
+Nexus Supply Group,SKU_44583,"Taipei, Taiwan",15,349.97,0.96,15000
+Horizon Materials,SKU_44583,"Jakarta, Indonesia",10,376.82,0.89,35000
+Nexus Supply Group,PHARMA_16331,"Sydney, Australia",7,77.35,0.86,50000
+Horizon Materials,PHARMA_16331,"Dubai, UAE",17,77.56,0.95,25000
+Global Supply Co,PHARMA_16331,"Singapore, Singapore",18,72.64,0.78,90000
+Horizon Materials,SEMI_74124,"San Jose, USA",10,37.93,0.89,20000
+Pioneer Components,SEMI_74124,"San Jose, USA",14,41.05,0.88,70000
+Global Supply Co,SEMI_74124,"Shanghai, China",14,37.66,0.89,25000
+Nexus Supply Group,TEX_11927,"Dubai, UAE",13,680.04,0.92,50000
+Nova Logistics,TEX_11927,"Chennai, India",14,674.69,0.83,45000
+Pioneer Components,TEX_11927,"Sao Paulo, Brazil",19,765.06,0.86,70000
+Horizon Materials,AUTO_88677,"Ho Chi Minh City, Vietnam",10,593.24,0.9,75000
+Nova Logistics,AUTO_88677,"Sydney, Australia",7,563.18,0.94,90000
+TechMakers Ltd,AUTO_88677,"Jakarta, Indonesia",12,553.02,0.93,25000
+Apex Manufacturing,AUTO_68324,"Sao Paulo, Brazil",7,77.5,0.85,50000
+TechMakers Ltd,AUTO_68324,"San Jose, USA",17,77.12,0.87,25000
+Vertex Industries,AUTO_68324,"Rotterdam, Netherlands",8,69.88,0.93,25000
+Nexus Supply Group,CHIP_50429,"Taipei, Taiwan",9,685.46,0.93,75000
+Global Supply Co,CHIP_50429,"Ho Chi Minh City, Vietnam",8,594.69,0.87,90000
+Vertex Industries,CHIP_50429,"Los Angeles, USA",19,694.11,0.9,70000
+Apex Manufacturing,PHARMA_19155,"Jakarta, Indonesia",13,486.8,0.93,60000
+Vertex Industries,PHARMA_19155,"Chennai, India",19,540.48,0.83,25000
+Nova Logistics,PHARMA_19155,"Sydney, Australia",21,556.88,0.87,25000
+Vertex Industries,TEX_72735,"Chennai, India",11,356.88,0.89,75000
+Nexus Supply Group,TEX_72735,"Dubai, UAE",7,337.29,0.81,25000
+Apex Manufacturing,TEX_72735,"Mexico City, Mexico",11,351.19,0.79,45000
+Horizon Materials,SKU_67841,"Jakarta, Indonesia",12,165.18,0.9,50000
+Prime Electronics,SKU_67841,"Los Angeles, USA",5,188.55,0.94,90000
+Apex Manufacturing,SKU_67841,"Jakarta, Indonesia",5,173.69,0.96,35000
+TechMakers Ltd,SEMI_11801,"Jakarta, Indonesia",13,426.74,0.94,50000
+Global Supply Co,SEMI_11801,"Shanghai, China",18,435.65,0.87,45000
+Nexus Supply Group,SEMI_11801,"Taipei, Taiwan",10,412.93,0.94,25000
+Vertex Industries,TEX_10144,"Los Angeles, USA",7,600.23,0.94,60000
+Prime Electronics,TEX_10144,"Tokyo, Japan",19,645.22,0.81,35000
+TechMakers Ltd,TEX_10144,"San Jose, USA",19,589.84,0.84,90000
+Global Supply Co,SKU_88714,"Ho Chi Minh City, Vietnam",13,624.61,0.88,50000
+Nexus Supply Group,SKU_88714,"Rotterdam, Netherlands",16,633.73,0.82,15000
+TechMakers Ltd,SKU_88714,"Detroit, USA",5,701.71,0.96,25000
+Nexus Supply Group,CHIP_21478,"Chennai, India",7,101.64,0.91,30000
+Nova Logistics,CHIP_21478,"Chicago, USA",19,110.21,0.91,90000
+Vertex Industries,CHIP_21478,"Rotterdam, Netherlands",10,99.52,0.96,15000
