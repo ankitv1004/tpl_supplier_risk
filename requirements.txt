@@ -1,4 +1,8 @@
-fastapi~=0.111.0
-uvicorn~=0.30.0
-pydantic~=2.7.0
-duckduckgo-search~=6.1.0
+fastapi
+uvicorn
+requests
+pydantic
+pandas
+chromadb
+python-multipart
+duckduckgo-search
