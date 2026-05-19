@@ -24,7 +24,7 @@ COPY suppliers.csv .
 COPY materials.csv .
 
 # Expose the port FastAPI runs on
-EXPOSE 8000
+EXPOSE 7860
 
 # Start the application using Uvicorn
-CMD ["uvicorn", "main:app", "--host", "0.0.0.0", "--port", "8000"]
+CMD ["uvicorn", "main:app", "--host", "0.0.0.0", "--port", "7860"]
