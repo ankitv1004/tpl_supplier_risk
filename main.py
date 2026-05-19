@@ -12,6 +12,7 @@ from duckduckgo_search import DDGS
 # ---------------------------------------------------------
 # 1. Config & Data Setup
 # ---------------------------------------------------------
+# Hardcoded API key as requested
 LLM_API_KEY = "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"
 LLM_API_URL = "https://api.groq.com/openai/v1/chat/completions"
 
@@ -23,13 +24,14 @@ SHIPPING_PREMIUM_BY_METHOD = {
     "road":         0.08,
 }
 
-# In-memory storage (replaces heavy Pandas & ChromaDB)
+# In-memory storage (lightweight replacements for Pandas & ChromaDB)
 history_data = []
 suppliers_data = []
 materials_data = []
 
+
 # ---------------------------------------------------------
-# 2. Modern Lifespan Setup (Lightweight Data Loading)
+# 2. Lifespan Setup (Lightweight Data Loading)
 # ---------------------------------------------------------
 def load_csv_data(filename: str) -> list:
     """Helper to load CSV rows into a list of dictionaries."""
@@ -40,16 +42,15 @@ def load_csv_data(filename: str) -> list:
         print(f"⚠️ Error loading {filename}: {e}")
         return []
 
+
 @asynccontextmanager
 async def lifespan(app: FastAPI):
     global history_data, suppliers_data, materials_data
     
-    # Load Historical Data (Replaces ChromaDB/SentenceTransformers)
     print("Loading historical data...")
     history_data = load_csv_data("supply_chain_history.csv")
     print(f"✅ Loaded {len(history_data)} historical records into memory.")
 
-    # Load Supplier & Material Data (Replaces Pandas)
     suppliers_data = load_csv_data("suppliers.csv")
     materials_data = load_csv_data("materials.csv")
     
@@ -58,6 +59,7 @@ async def lifespan(app: FastAPI):
     print(f"✅ Loaded {len(suppliers_data)} supplier rows | {n_sup} suppliers | {n_sku} SKUs.")
     
     yield
+
 
 app = FastAPI(
     title="Supply Chain Agentic AI Orchestrator (Lightweight Edition)",
@@ -71,6 +73,7 @@ app.add_middleware(
     allow_methods=["*"],
     allow_headers=["*"],
 )
+
 
 # ---------------------------------------------------------
 # 3. Data Models & Helper Functions
@@ -86,8 +89,9 @@ class SupplyChainEvent(BaseModel):
     current_stock: int
     daily_demand: int
 
+
 def get_historical_context(query_text: str, n_results: int = 3) -> str:
-    """Lightweight RAG: Uses simple keyword overlap instead of heavy embeddings."""
+    """Lightweight RAG: Uses token keyword overlap instead of heavy embedding models."""
     if not history_data:
         return "No historical context available."
     
@@ -109,6 +113,7 @@ def get_historical_context(query_text: str, n_results: int = 3) -> str:
     
     return "\n".join(top_docs) if top_docs else "No relevant past events found."
 
+
 def perform_web_search(query: str, max_results: int = 3) -> str:
     try:
         with DDGS() as ddgs:
@@ -117,6 +122,7 @@ def perform_web_search(query: str, max_results: int = 3) -> str:
     except Exception:
         return "Web search currently unavailable."
 
+
 def find_alternate_suppliers(sku_id: str, current_supplier: str) -> list:
     return [
         s for s in suppliers_data 
@@ -124,14 +130,16 @@ def find_alternate_suppliers(sku_id: str, current_supplier: str) -> list:
         and str(s.get('supplier_name', '')).strip().lower() != current_supplier.strip().lower()
     ]
 
+
 def get_material_description(sku_id: str) -> str:
     for m in materials_data:
         if str(m.get('sku_id', '')).strip() == str(sku_id).strip():
             return m.get('material_description', f"Material for {sku_id}")
     return f"Material for {sku_id}"
 
+
 def _make_llm_request(payload: dict, headers: dict) -> dict:
-    """Helper to make HTTP requests using standard library instead of requests package."""
+    """Helper to make HTTP requests using the standard library instead of external dependencies."""
     req = urllib.request.Request(
         LLM_API_URL, 
         data=json.dumps(payload).encode('utf-8'), 
@@ -141,10 +149,13 @@ def _make_llm_request(payload: dict, headers: dict) -> dict:
     with urllib.request.urlopen(req) as response:
         return json.loads(response.read().decode('utf-8'))
 
+
 async def call_agent(system_prompt: str, user_prompt: str, model_name: str, expect_json: bool = True) -> dict:
+    # Added a valid User-Agent to ensure Cloudflare doesn't block the request with a 403 Forbidden error
     headers = {
         "Authorization": f"Bearer {LLM_API_KEY}",
-        "Content-Type": "application/json"
+        "Content-Type": "application/json",
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"
     }
     payload = {
         "model": model_name,
@@ -393,6 +404,7 @@ Output strictly valid JSON with keys:
         }
     except Exception as e:
         raise HTTPException(status_code=500, detail=str(e))
+
 
 @app.get("/api/health")
 def health_check():
