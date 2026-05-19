@@ -69,7 +69,7 @@ def load_historical_data():
 
 def lookup_alternate_suppliers(sku_id: str) -> str:
     """Helper function to extract alternative suppliers for a specific SKU from local CSV."""
-    csv_file = "alternate_suppliers.csv"
+    csv_file = "suppliers.csv"
     if not os.path.exists(csv_file):
         return "No alternate supplier database found."
     try:
